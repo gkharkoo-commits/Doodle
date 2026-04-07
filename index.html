@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Skranji:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Skranji:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header-section">
+        <div class="page-width">
+            <div class="header-section__wrapper">
+                <div class="header-section__logo-bar">
+                    <div class="header-section__bar">
+                        <i class="fa fa-bars" style="font-size:36px"></i>
+                    </div>
+                    <div class="header-section__logo">
+                        <img src="images/logo.png" alt="">
+                    </div>
+                </div>
+                <div class="header-section__sarch-bar">
+                    <input type="text" placeholder="Search">
+                    <div class="header-section__sarch-svg">
+                        <svg width="45" height="41" viewBox="0 0 45 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="44" height="40" transform="translate(0.5 0.639999)" fill="#EDEDED" />
+                            <path
+                                d="M27.8137 24.3827C28.8508 23.0068 29.4156 21.3228 29.4156 19.5978C29.4156 15.2133 25.8423 11.64 21.4578 11.64C17.0733 11.64 13.5 15.2133 13.5 19.5978C13.5 23.9823 17.0733 27.5556 21.4578 27.5556C23.1726 27.5556 24.8668 26.9908 26.2325 25.9537L29.9187 29.64L31.4897 28.069L27.8035 24.3827H27.8137ZM27.1874 19.5978C27.1874 21.0969 26.6124 22.5139 25.5753 23.5921L25.4521 23.7153C24.3842 24.7626 22.9672 25.3377 21.4681 25.3377C18.3055 25.3377 15.7384 22.7706 15.7384 19.6081C15.7384 16.4455 18.2952 13.8682 21.4578 13.8682C24.6204 13.8682 27.1874 16.4352 27.1874 19.5978Z"
+                                fill="black" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="header-section__icons">
+                    <div class="header-section__icon-svg">
+                        <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15.1801 13.796H6.82012C4.22412 13.796 2.06812 15.996 2.06812 18.548V20.66C2.06812 21.056 2.28812 21.232 2.64012 21.232C2.99212 21.232 3.21212 21.012 3.21212 20.66V18.548C3.21212 16.612 4.88411 14.94 6.82012 14.94H15.1801C17.1161 14.94 18.7881 16.612 18.7881 18.548V20.66C18.7881 21.056 19.0081 21.232 19.3601 21.232C19.7121 21.232 19.9321 21.012 19.9321 20.66V18.548C19.9321 15.996 17.7761 13.796 15.1801 13.796Z"
+                                fill="black" stroke="black" stroke-width="0.528" />
+                            <path
+                                d="M11 11.64C13.596 11.64 15.752 9.44 15.752 6.888C15.752 4.292 13.552 2.136 11 2.136C8.44805 2.136 6.24805 4.336 6.24805 6.888C6.24805 9.44 8.40405 11.64 11 11.64ZM11 3.236C12.936 3.236 14.608 4.908 14.608 6.844C14.608 8.78 12.936 10.452 11 10.452C9.06405 10.452 7.39205 8.78 7.39205 6.844C7.39205 4.908 9.06405 3.236 11 3.236Z"
+                                fill="black" stroke="black" stroke-width="0.528" />
+                        </svg>
+
+                    </div>
+                    <div class="header-section__icon-svg">
+                        <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M18.9199 7.504H15.4879V5.216C15.4879 4.336 15.1359 3.5 14.5199 2.884C13.9039 2.312 13.0679 1.96 12.1879 1.96H9.76795C8.88795 1.96 8.05195 2.312 7.43595 2.928C6.81995 3.544 6.46795 4.38 6.46795 5.26V7.548H3.07995C2.81595 7.548 2.59595 7.768 2.59595 8.032V17.888C2.59595 18.812 2.94795 19.692 3.60795 20.352C4.26795 21.012 5.14795 21.364 6.07195 21.364H15.9279C16.8519 21.364 17.7319 21.012 18.3919 20.352C19.0519 19.692 19.4039 18.812 19.4039 17.888V8.032C19.4039 7.9 19.3599 7.768 19.2719 7.68C19.1399 7.592 19.0519 7.504 18.9199 7.504ZM7.47995 5.26C7.47995 4.644 7.74395 4.072 8.13995 3.632C8.57995 3.192 9.15195 2.972 9.76795 2.972H12.1879C12.8039 2.972 13.3759 3.236 13.8159 3.632C14.2559 4.072 14.4759 4.644 14.4759 5.26V7.548H7.47995V5.26ZM18.3919 17.844C18.3919 18.504 18.1279 19.12 17.6439 19.604C17.1599 20.088 16.5439 20.352 15.8839 20.352H6.07195C5.41195 20.352 4.79595 20.088 4.31195 19.604C3.82795 19.12 3.56395 18.504 3.56395 17.844V8.516H6.46795V10.804C6.46795 11.068 6.68795 11.288 6.95195 11.288C7.21595 11.288 7.43595 11.068 7.43595 10.804V8.516H14.5199V10.804C14.5199 11.068 14.7399 11.288 15.0039 11.288C15.2679 11.288 15.4879 11.068 15.4879 10.804V8.516H18.3919V17.844Z"
+                                fill="black" stroke="black" stroke-width="0.528" />
+                        </svg>
+
+                    </div>
+                </div>
+            </div>
+            <div class="header-section__flexer">
+                <ul class="header-section__menu">
+                    <li class="header-section__menu-list"><a href="#">Home </a></li>
+                    <li class="header-section__menu-list"><a href="#">Collection
+                            <svg width="9" height="10" viewBox="0 0 9 10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M3.74716 7.0904L0.2776 3.62082C0.110266 3.45348 0.110266 3.18219 0.2776 3.01488L0.682269 2.61021C0.849317 2.44316 1.12005 2.44284 1.2875 2.60949L4.05014 5.3592L6.81277 2.60949C6.98021 2.44284 7.25095 2.44316 7.418 2.61021L7.82266 3.01488C7.99 3.18221 7.99 3.4535 7.82266 3.62082L4.35312 7.0904C4.18579 7.25771 3.9145 7.25771 3.74716 7.0904Z"
+                                    fill="black" />
+                            </svg>
+                        </a></li>
+                    <li class="header-section__menu-list"><a href="#">About Us</a></li>
+                    <li class="header-section__menu-list"><a href="#">All products</a></li>
+                    <li class="header-section__menu-list"><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="banner-section">
+        <div class="banner-section__image">
+            <img src="images/bannerimg.png" alt="">
+            <div class="banner-section__info">
+                <h2 class="banner-section__info-text">
+                    Doodle Apparel & Lifestyle Goods for Dog Lovers
+                </h2>
+                <p class="banner-section__info-para">
+                    A lifestyle brand for proud doodle parents
+                </p>
+                <a href="#" class="banner-section__info-btn">
+                    Shop Now
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="marque-section">
+        <marquee behavior="scroll" direction="" loop="infinite">
+            <div class="marquee-section__info">
+                <p class="marquee-section__info-para">
+                    🎉 Our very first drop is live — wear your Doodle pride in Style
+                </p>
+                <p class="marquee-section__info-para">
+                    🎉 Our very first drop is live — wear your Doodle pride in Style
+                </p>
+                <p class="marquee-section__info-para">
+                    🎉 Our very first drop is live — wear your Doodle pride in Style
+                </p>
+                <p class="marquee-section__info-para">
+                    🎉 Our very first drop is live — wear your Doodle pride in Style
+                </p>
+                <p class="marquee-section__info-para">
+                    🎉 Our very first drop is live — wear your Doodle pride in Style
+                </p>
+            </div>
+        </marquee>
+    </div>
+    <div class="Customer-swiper-section">
+        <div class="page-width">
+            <h3 class="Customer-swiper-section-text">
+                Shop Customer Favorites
+            </h3>
+            <div class="swiper customerSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner display">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt5.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt4.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt3.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt2.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt1.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="customer-section__cards">
+                            <div class="customer-section__cards-inner">
+                                <div class="customer-section__inner-image">
+                                    <img src="images/shirt5.jpg" alt="">
+                                    <div class="customer-section__image-svg">
+                                        <svg width="46" height="47" viewBox="0 0 46 47" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_1_161)">
+                                                <rect x="3" y="1.5" width="40" height="40" rx="20" fill="white" />
+                                                <g clip-path="url(#clip0_1_161)">
+                                                    <path
+                                                        d="M26 15H20C19.3 15 18.7 15.6 18.7 16.3V26.8C18.7 27.5 19.3 28.1 20 28.1H26C26.7 28.1 27.3 27.5 27.3 26.8V16.2C27.2 15.6 26.7 15 26 15ZM26.2 16.2V26.7C26.2 26.8 26.1 26.9 26 26.9H20C19.9 26.9 19.8 26.8 19.8 26.7V16.2C19.8 16.1 19.9 16 20 16H26C26.1 16 26.2 16.1 26.2 16.2Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M17.5 26.5C17.4 26.5 17.2 26.5 17.2 26.3L15 18.7C15 18.6 15 18.6 15 18.5L15.1 18.4L17.8 17.7V16.7L14.9 17.5C14.6 17.6 14.3 17.8 14.2 18C14 18.3 14 18.6 14 18.9L16.2 26.6C16.4 27.1 16.9 27.5 17.4 27.5C17.5 27.5 17.6 27.5 17.7 27.4L17.9 27.3V26.3L17.5 26.5Z"
+                                                        fill="black" />
+                                                    <path
+                                                        d="M31.1001 17.5L28.1001 16.7V17.7L30.8001 18.4C30.9001 18.4 30.9001 18.4 30.9001 18.5C30.9001 18.5 30.9001 18.6 30.9001 18.7L28.8001 26.4C28.8001 26.5 28.6001 26.6 28.5001 26.6L28.1001 26.5V27.5L28.2001 27.6C28.3001 27.6 28.4001 27.7 28.6001 27.7C29.1001 27.7 29.6001 27.4 29.8001 26.8L32.0001 18.9V18.8C32.1001 18.3 31.7001 17.7 31.1001 17.5Z"
+                                                        fill="black" />
+                                                </g>
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_1_161" x="0" y="0.5" width="46" height="46"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feMorphology radius="1" operator="dilate" in="SourceAlpha"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feOffset dy="2" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_1_161" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_1_161" result="shape" />
+                                                </filter>
+                                                <clipPath id="clip0_1_161">
+                                                    <rect x="12" y="12.5" width="22" height="18" rx="9" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="customer-section__inner-info">
+                                    <p class="customer-section__inner-para">
+                                        Doodle Mom heavyweight boxy tee
+                                    </p>
+                                    <div class="customer-section__inner-circles">
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                        <div class="customer-section__circle">
+
+                                        </div>
+                                    </div>
+                                    <span class="customer-section__inner-price">
+                                        From $44.00
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="customer-section__cards-alpha">
+                                <div class="customer-section__cards-image">
+                                    <img src="images/mugs.jpg" alt="">
+                                    <span class="customer-section__cards-cup">Mugs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="customer-button-next">
+                <svg width="41" height="41" viewBox="0 0 41 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g opacity="0.4" filter="url(#filter0_d_1_287)">
+                        <rect x="3.06006" y="2.75" width="34" height="34" rx="17" fill="#ECECEC"
+                            shape-rendering="crispEdges" />
+                        <path
+                            d="M20.0723 14.9127C19.8707 14.6958 19.5437 14.6958 19.3421 14.9127L15.2113 19.3572C15.0096 19.5741 15.0096 19.9259 15.2113 20.1428L19.3421 24.5873C19.5437 24.8042 19.8707 24.8042 20.0723 24.5873C20.274 24.3703 20.274 24.0186 20.0723 23.8016L16.823 20.3056H24.5437C24.8289 20.3056 25.0601 20.0568 25.0601 19.75C25.0601 19.4432 24.8289 19.1944 24.5437 19.1944H16.823L20.0723 15.6984C20.274 15.4814 20.274 15.1297 20.0723 14.9127Z"
+                            fill="black" />
+                    </g>
+                    <defs>
+                        <filter id="filter0_d_1_287" x="0.0600586" y="0.75" width="40" height="40"
+                            filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                            <feColorMatrix in="SourceAlpha" type="matrix"
+                                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                            <feOffset dy="1" />
+                            <feGaussianBlur stdDeviation="1.5" />
+                            <feComposite in2="hardAlpha" operator="out" />
+                            <feColorMatrix type="matrix"
+                                values="0 0 0 0 0.85098 0 0 0 0 0.85098 0 0 0 0 0.85098 0 0 0 1 0" />
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_287" />
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_287" result="shape" />
+                        </filter>
+                    </defs>
+                </svg>
+            </div>
+            <div class="customer-button-prev">
+                <svg width="41" height="41" viewBox="0 0 41 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g filter="url(#filter0_d_1_290)">
+                        <rect x="3.93994" y="2.75" width="34" height="34" rx="17" fill="#ECECEC"
+                            shape-rendering="crispEdges" />
+                        <path
+                            d="M20.9277 24.5873C21.1293 24.8042 21.4563 24.8042 21.6579 24.5873L25.7887 20.1428C25.9904 19.9259 25.9904 19.5741 25.7887 19.3572L21.6579 14.9127C21.4563 14.6958 21.1293 14.6958 20.9277 14.9127C20.726 15.1297 20.726 15.4814 20.9277 15.6984L24.177 19.1944H16.4563C16.1711 19.1944 15.9399 19.4432 15.9399 19.75C15.9399 20.0568 16.1711 20.3056 16.4563 20.3056H24.177L20.9277 23.8016C20.726 24.0186 20.726 24.3703 20.9277 24.5873Z"
+                            fill="black" />
+                    </g>
+                    <defs>
+                        <filter id="filter0_d_1_290" x="0.939941" y="0.75" width="40" height="40"
+                            filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                            <feColorMatrix in="SourceAlpha" type="matrix"
+                                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                            <feOffset dy="1" />
+                            <feGaussianBlur stdDeviation="1.5" />
+                            <feComposite in2="hardAlpha" operator="out" />
+                            <feColorMatrix type="matrix"
+                                values="0 0 0 0 0.85098 0 0 0 0 0.85098 0 0 0 0 0.85098 0 0 0 1 0" />
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_290" />
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_290" result="shape" />
+                        </filter>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <div class="products-section">
+        <div class="page-width">
+            <div class="swiper productsSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item6.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="products-section__image">
+                            <img src="images/item6.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="Gallery-section">
+        <div class="page-width">
+            <h3 class="Gallery-section__text">
+                Shop Doodle Society Top Picks
+            </h3>
+            <p class="Gallery-section__para">
+                Doodle Apparel & Lifestyle Goods for Dog Lovers
+            </p>
+            <div class="Gallery-section__wrapper">
+                <div class="Gallery-section__image">
+                    <img src="images/pro1.png" alt="">
+                </div>
+                <div class="Gallery-section__image">
+                    <img src="images/pro2.png" alt="">
+                </div>
+                <div class="Gallery-section__image">
+                    <img src="images/pro3.png" alt="">
+                </div>
+                <div class="Gallery-section__image">
+                    <img src="images/pro4.png" alt="">
+                </div>
+                <div class="Gallery-section__image">
+                    <img src="images/pro5.png" alt="">
+                </div>
+                <div class="Gallery-section__image">
+                    <img src="images/pro6.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="pics-section">
+        <div class="pics-section__wrapper">
+            <div class="pics-section__image-left">
+                <img src="images/Container.png" alt="">
+            </div>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="pics-section__image">
+                            <img src="images/container(1).png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="pics-section__image">
+                            <img src="images/Product mockup.png" alt="">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="pics-section__image">
+                            <img src="images/pro2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="vedio-section">
+        <div class="vedio-section__vedio">
+            <video poster="images/pro2.png" controls="controls" autoplay="autoplay"
+                src="images/VID20240806103543.mp4"></video>
+        </div>
+    </div>
+    <div class="footer-section">
+        <div class="page-width">
+            <h3 class="footer-section__text">
+                FAQs
+            </h3>
+            <div class="footer-section__wrapper">
+                <div class="footer-section__info">
+                    <p class="footer-section__info-para">
+                        How long will it take to receive my order?
+                    </p>
+                    <div class="footer-section__info-svg">
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="9.5" cy="9.5" r="9.5" fill="black" />
+                            <path d="M5 8L9.5 12L14 8" stroke="white" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="footer-section__info">
+                    <p class="footer-section__info-para">
+                        Can I exchange for a different size?
+                    </p>
+                    <div class="footer-section__info-svg">
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="9.5" cy="9.5" r="9.5" fill="black" />
+                            <path d="M5 8L9.5 12L14 8" stroke="white" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="footer-section__info">
+                    <p class="footer-section__info-para">
+                        Do you ship internationally?
+                    </p>
+                    <div class="footer-section__info-svg">
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="9.5" cy="9.5" r="9.5" fill="black" />
+                            <path d="M5 8L9.5 12L14 8" stroke="white" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="footer-section__info">
+                    <p class="footer-section__info-para">
+                        Are your products made in the USA?
+                    </p>
+                    <div class="footer-section__info-svg">
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="9.5" cy="9.5" r="9.5" fill="black" />
+                            <path d="M5 8L9.5 12L14 8" stroke="white" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="footer-section__info">
+                    <p class="footer-section__info-para">
+                        How do I care for my apparel?
+                    </p>
+                    <div class="footer-section__info-svg">
+                        <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="9.5" cy="9.5" r="9.5" fill="black" />
+                            <path d="M5 8L9.5 12L14 8" stroke="white" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".customerSwiper", {
+            slidesPerView: 4.81,
+            spaceBetween: 35,
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".customer-button-next",
+                prevEl: ".customer-button-prev",
+            },
+            breakpoints: {
+                1024: {
+                    slidesPerView: 2.5,
+                    spaceBetween: 10,
+                },
+                // when window width is >= 640px
+                1440: {
+                    slidesPerView: 3,
+                    spaceBetween: 20,
+                },
+                // when window width is >= 1024px
+                1800: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            },
+        });
+        var swiper = new Swiper(".productsSwiper", {
+            slidesPerView: 10,
+            spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                1024: {
+                    slidesPerView: 5,
+                    spaceBetween: 10,
+                },
+                // when window width is >= 640px
+                1440: {
+                    slidesPerView: 7,
+                    spaceBetween: 20,
+                },
+                // when window width is >= 1024px
+                1800: {
+                    slidesPerView: 10.5,
+                    spaceBetween: 30,
+                },
+            },
+        });
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 2,
+            spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+    </script>
+</body>
+
+</html>

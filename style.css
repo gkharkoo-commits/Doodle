@@ -1,0 +1,553 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+.page-width{
+    max-width: 1920px;
+    width: 100%;
+    padding: 0px 63px;
+    margin: 0 auto;
+}
+/* ------common css end -------- */
+.header-section{
+    background: rgba(255, 255, 255, 1);
+
+}
+.header-section__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 20px;
+    padding: 20px 0px;
+}
+.header-section__logo-bar{
+    display: flex;
+    align-items: center;
+    column-gap: 27px;
+    flex: 1;
+}
+.header-section__bar{
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.header-section__bar svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.header-section__logo{
+    max-width: 180px;
+    width: 100%;
+}
+.header-section__logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.header-section__sarch-bar{
+    position: relative;
+    display: flex;
+    align-items: center;
+    max-width: 750px;
+    width: 100%;
+}
+.header-section__sarch-bar input {
+    height: 100%;
+    background: rgba(221, 221, 221, 1);
+    padding: 11.5px 0px 11.5px 17px;
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 13.6px;
+    line-height: 1;
+    letter-spacing: 0;
+    width: 100%;
+    align-items: center;
+    border: none;
+    flex: 1;
+}
+.header-section__sarch-svg{
+    width: 44px;
+    height: 40px;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+}
+.header-section__sarch-bar svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.header-section__icons{
+    display: flex;
+    align-items: center;
+    column-gap: 18px;
+    flex: 1;
+    justify-content: end;
+}
+.header-section__icon-svg{
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+.header-section__icon-svg svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.header-section__flexer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 0px;
+}
+.header-section__menu{
+    display: flex;
+    align-items: center;
+    column-gap: 39px;
+}
+.header-section__menu-list a{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 22px;
+    letter-spacing: 0.68px;
+    color: rgba(0, 0, 0, 1);
+
+}
+.header-section__menu-list a svg{
+    width: 8px;
+    height: 9px;
+}
+/* -----------header-section end ---------------- */
+.banner-section{
+
+}
+.banner-section__image{
+    position: relative;
+}
+.banner-section__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/0.4;
+}
+.banner-section__info{
+    position: absolute;
+    bottom: 50px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+.banner-section__info-text{
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 61.6px;
+    letter-spacing: 0;
+    text-align: center;
+    margin-bottom: 14.59px;
+    color: rgba(255, 255, 255, 1);
+}
+.banner-section__info-para{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 13.6px;
+    line-height: 21.73px;
+    letter-spacing: 0.68px;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+}
+.banner-section__info-btn {
+    max-width: 220px;
+    width: 100%;
+    padding: 20px 20px;
+    font-family: "Inter";
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0.68px;
+    text-align: center;
+    background: rgba(255, 255, 255, 1);
+    margin-top: 23.73px;
+     display: inline-block;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    color: black;
+    border-radius: 16px;
+}
+/* ------------banner-section end ---------------- */
+.marque-section{
+    padding: 13px 0px;
+    background-color: black;
+}
+.marquee-section__info{
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+.marquee-section__info-para{
+    color: white;
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16.8px;
+    letter-spacing: 0.68px;
+}
+/* ----------marquee-section end -------------- */
+.Customer-swiper-section{
+    padding: 39px 50px 0px 50px;
+    overflow: hidden;
+    position: relative;
+}
+.Customer-swiper-section .swiper {
+    overflow:visible;
+}
+.customer-button-next{
+    position: absolute;
+    left: 51px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+.customer-button-prev{
+    position: absolute;
+    right: 51px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.Customer-swiper-section-text{
+    font-family: "Nunito";
+    font-weight: 600;
+    font-size: 25.2px;
+    line-height: 40.32px;
+    letter-spacing: 0.63px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.customer-section__cards-inner{
+    background-color: black;
+    border-radius: 14px;
+    display: block;
+}
+.customer-section__inner-image{
+    position: relative;
+    padding: 7px 8px 0px;
+}
+.customer-section__inner-image img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    border-radius: 14px;
+}
+.customer-section__image-svg{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.customer-section__image-svg svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.customer-section__inner-info{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 19px 30px 8px;
+}
+.customer-section__inner-para{
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 13.6px;
+    line-height: 21.73px;
+    letter-spacing: 0.68px;
+    text-align: center;
+    margin-bottom: 9px;
+    color: white;
+}
+.customer-section__inner-circles{
+    display: flex;
+    align-items: center;
+    margin-bottom: 2.5px;
+    column-gap: 3.5px;
+}
+.customer-section__circle{
+    width: 18px;
+    height: 18px;
+    border: 1px solid white;
+    border-radius: 100%;
+    background-color: white;
+}
+.customer-section__inner-price{
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 13.6px;
+    line-height: 16.3px;
+    letter-spacing: 0.68px;
+    text-align: center;
+    color: white;
+}
+.display-show{
+    display: block;
+}
+.customer-section__cards{
+    position: relative;
+}
+.customer-section__cards-alpha{
+    position: absolute;
+    top:0px;
+    left: 0;
+    z-index: 3;
+    display: none;
+    border: 9px solid black;
+    border-radius: 14px;
+    padding-bottom:49px;
+}
+.customer-section__cards-image {
+    padding: 43px 8px 0px 0px;
+    position: relative;
+}
+.customer-section__cards-image img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.customer-section__cards-cup{
+    position: absolute;
+    bottom: 20px;
+    left: 20;
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 16.3px;
+    letter-spacing: 0.68px;
+    text-align: center;
+}
+.customer-section__cards:hover .customer-section__cards-alpha{
+    display: block;
+    z-index: 4;  
+}
+.customer-section__cards:hover .customer-section__cards-inner{
+    display: none;
+}
+.customer-section .swiper-slide .swiper-slide-active {
+    width: 353.459px;
+    margin-right: 35px;
+}
+/* ----------- customer-section end ------------- */
+.products-section{
+    margin-top: 105px;
+    overflow: hidden;
+    background-color: black;
+     padding:35px 15px;
+}
+.products-section .swiper {
+    overflow: visible;
+}
+.products-section__image{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 100%;
+    aspect-ratio: 1/1;
+}
+/* ------------products-section end -------------- */
+.Gallery-section{
+    padding-top: 89px;
+}
+.Gallery-section__text{
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: 49.5px;
+    line-height: 54.45px;
+    letter-spacing: 0;
+    text-align: center;
+    margin-bottom: 12px;
+}
+.Gallery-section__para{
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 15.5px;
+    line-height: 24.83px;
+    letter-spacing: 0.68px;
+    text-align: center;
+    margin-bottom: 90px;
+}
+.Gallery-section__wrapper{
+    padding: 0px 37px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 43px;
+}
+.Gallery-section__image{
+    border:9px solid rgba(0, 0, 0, 1);
+    border-radius: 14px;
+}
+.Gallery-section__image img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1.3;
+}
+/* --------------Gallery-section end ----------- */
+.pics-section{
+    background: rgba(255, 237, 237, 1);
+}
+.pics-section__wrapper{
+    display: flex;
+    align-items: center; 
+}
+.pics-section .swiper.mySwiper.swiper-initialized.swiper-horizontal{
+    max-width: 780px;
+    width: 100%;
+    margin-right: unset;
+}
+.pics-section__image-left{
+    max-width: 50%;
+    width: 100%;
+}
+.pics-section__image-left img{
+   width: 100%;
+   height: 100%;
+   display: block;
+   object-fit: cover;
+
+}
+.pics-section__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid gray;
+    padding: 31px 0px;
+    aspect-ratio: 1/1.5;
+}
+.pics-section__image{
+    max-width: 264px;
+    width: 100%;
+}
+.vedio-section{
+    padding: 60px 63px;
+}
+.vedio-section__vedio{
+    max-width: 1794px;
+    width: 100%;
+}
+.vedio-section__vedio video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/0.363;
+}
+/* ------------- vedio-section end ------------ */
+.footer-section{
+
+}
+.footer-section__wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer-section__text{
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: 25.2px;
+    line-height: 27.72px;
+    letter-spacing: 0;
+    text-align: center;
+}
+.footer-section__wrapper :nth-child(5){
+    border-bottom: none;
+}
+.footer-section__info{
+    max-width: 998px;
+    width: 100%;
+    padding: 22px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 20px;
+    border-bottom: 1px solid black;
+}
+.footer-section__info-para{
+    font-family: "Nunito";
+    font-weight: 700;
+    font-size: 15.5px;
+    line-height: 17.07px;
+    letter-spacing: 0;
+}
+.footer-section__info-svg{
+    width: 19px;
+    height: 19px;
+    cursor: pointer;
+}
+.footer-section__info-svg svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* ------------ footer-section end ---------------- */
+/* -------- Responsive start ------------- */
+@media  (max-width:1800px) {
+.banner-section__info-text {
+    font-size: 52px;
+}
+}
+@media  (max-width:1679px) {
+.banner-section__info-text {
+    font-size: 49px;
+}
+.pics-section .swiper.mySwiper.swiper-initialized.swiper-horizontal {
+    max-width: 439px;
+    margin-right: unset;
+}
+.banner-section__info-text {
+    font-size: 47px;
+}
+}
+
+@media  (max-width:1440px) {
+.banner-section__info-text {
+    font-size: 38px;
+}
+}
+@media  (max-width:1279px) {
+.banner-section__info-text {
+    font-size: 32px;
+}
+}
+@media  (max-width:1024px) {
+.banner-section__info-text {
+    font-size: 31px;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
